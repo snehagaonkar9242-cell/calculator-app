@@ -1,0 +1,99 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+   background-attachment: fixed;
+  margin: 0;
+  background: linear-gradient(135deg, #2c4fa3 0%, #3f6bbd 40%, #6fa3d6 100%);
+}
+
+.calculator {
+  width: 350px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.2),
+    0 10px 15px rgba(0, 0, 0, 0.1);
+
+  text-align: center;
+}
+
+.card {
+  width: 350px;
+  padding: 30px;
+  border-radius: 16px;
+
+  /* 🔥 soft white glass effect */
+  background: rgba(255, 255, 255, 0.9);
+
+  /* 🔥 EXACT SHADOW STYLE */
+  box-shadow:
+    0 25px 50px rgba(0, 0, 0, 0.25),
+    0 10px 20px rgba(0, 0, 0, 0.15);
+
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 5px;
+  color: #2a5298;
+}
+
+.tag {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 10px;
+  font-weight: 600;
+}
+
+input, select {
+  width: 100%;
+  font-size: 16px;
+  padding: 12px;
+  border: 0px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  margin-right: 20px;
+  outline: none;
+}
+
+input{
+    box-sizing: border-box;
+}
+
+input:focus, select:focus {
+  border-color: #2a5298;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px;
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background:linear-gradient(135deg, #3f6bbd, #2c4fa3);
+  border: none;
+  color: white;
+  font-size: 16px;
+  text-decoration: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  background: #1e3c72;
+   opacity: 0.9;
+}
